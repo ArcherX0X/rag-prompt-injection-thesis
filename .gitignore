@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+
+# large data files
+data/
+results/runs.jsonl
+results/experiment_log.txt
+results/*.json
+results/*.csv
