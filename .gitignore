@@ -9,3 +9,11 @@ results/runs.jsonl
 results/experiment_log.txt
 results/*.json
 results/*.csv
+results/experiment_report.md
+results/experiment_report.html
+
+# thesis (managed separately / on Overleaf)
+thesis/
+
+# macOS
+.DS_Store
